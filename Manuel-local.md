@@ -8,7 +8,7 @@
 
     ```bash
         git clone https://github.com/TValisoa/Image_Search_Engine_2025.git
-        cd Image_Search_Engine_2025
+        cd CLOUD-COMPUTING-PROJECT
     ```
 
 2. Télécharger les fichiers nécessaires (images, modèles, etc.) :
