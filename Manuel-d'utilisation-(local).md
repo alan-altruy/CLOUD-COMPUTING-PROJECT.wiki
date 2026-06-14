@@ -1,5 +1,3 @@
-# Manuel d'utilisation
-
 ## Pré-requis
 
 - Docker et Docker Compose installés sur votre machine.
