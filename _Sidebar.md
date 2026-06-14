@@ -3,7 +3,7 @@
 ---
 
 ## Accueil
-- [[Image Search Engine]]
+- [[Home]]
 
 ---
 
