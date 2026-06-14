@@ -1,21 +1,13 @@
 # Image Search Engine
 
----
-
 ## Accueil
-- [[Home]]
+- [Image Search Engine](Home)
 
----
-
-## Manuels d'utilisation
-- [[Manuel d'utilisation (web-app)]]
-- [[Manuel d'utilisation (local)]]
-
----
+## Manuels 
+- [Web-app](Manuel d'utilisation (web-app))
+- [Mode local](Manuel d'utilisation (local))
 
 ## Démonstration
-- [[Démo : persistance des volumes Docker]]
-- [[Démo : persistance des volumes Minikube]]
-- [[Démo Kubernetes ‐ Autoscaling (HPA)]]
-
----
+- [Persistance des volumes Docker](Démo : persistance des volumes Docker)
+- [Persistance des volumes Minikube](Démo : persistance des volumes Minikube)
+- [Autoscaling (HPA)](Démo Kubernetes ‐ Autoscaling (HPA))
