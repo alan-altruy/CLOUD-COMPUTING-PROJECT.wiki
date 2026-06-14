@@ -1,6 +1,3 @@
-
-# Multimedia Research Engine
-
 Projet réalisé dans le cadre de l'AA « I-ILIA-208: Cloud & Edge Computing  ».
 
 But : un moteur de recherche d'images utilisant des features extraites par deep learning pour retrouver des images similaires.
