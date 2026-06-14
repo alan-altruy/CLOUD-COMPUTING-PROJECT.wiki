@@ -1,5 +1,3 @@
-# Manuel d'utilisation
-
 ## Pré-requis
 
 - Docker et Docker Compose installés sur votre machine.
@@ -49,9 +47,3 @@
 ## Utilisation de l'application
 
 Le nom d'utilisateur et le mot de passe pour accéder à l'application sont fournis dans le fichier `.env`
-
-## Scripts de démonstration
-
-1. Démo de l'autoscaling (HPA) avec Kubernetes: [Voir la démo](../demonstration/DEMO-Autoscaling.md)
-2. Démo de la persistance des volumes Docker: [Voir la démo](../demonstration/DEMO-Volume-Persistent-DOCKER.md)
-3. Démo de la persistance des volumes Minikube: [Voir la démo](../demonstration/DEMO-Volume-Persistent-MINIKUBE.md)
