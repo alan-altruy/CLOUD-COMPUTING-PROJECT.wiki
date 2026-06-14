@@ -20,7 +20,6 @@ minikube stop
 ## 3. Redémarrez Minikube pour relancer le cluster et les conteneurs
 
 ```bash
-cd Image_Search_Engine_2026
 sh ./mk/deploy.sh
 ```
 
