@@ -8,7 +8,7 @@
 1. Cloner le projet :
 
     ```bash
-        git clone https://github.com/TValisoa/Image_Search_Engine_2025.git
+        git clone https://github.com/alan-altruy/Image_Search_Engine_2025.git
         cd CLOUD-COMPUTING-PROJECT
     ```
 
